@@ -1,0 +1,62 @@
+# =============================================================================
+# Python
+# =============================================================================
+
+# Virtual environment — never commit this. It's gigabytes of packages
+# that are reproducible from requirements.txt alone
+venv/
+.venv/
+env/
+
+# Python bytecode — auto-generated, machine-specific, adds noise to diffs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / build artifacts
+dist/
+build/
+*.egg-info/
+
+# =============================================================================
+# Environment & Secrets
+# =============================================================================
+
+# The REAL .env file — may contain API keys, passwords, local paths
+# We commit .env.example (a template) but NEVER the real .env
+.env
+
+# =============================================================================
+# Application Data
+# =============================================================================
+
+# The entire data/ directory — this is user-generated content at runtime.
+# Downloaded audio, thumbnails, transcripts, notes, and the database
+# are personal to each user's machine and can be gigabytes in size
+data/
+
+# =============================================================================
+# OS & Editor Junk
+# =============================================================================
+
+# macOS directory metadata
+.DS_Store
+
+# Windows thumbnail cache
+Thumbs.db
+
+# VS Code workspace settings (optional — some teams commit this, some don't)
+.vscode/
+
+# JetBrains / PyCharm
+.idea/
+
+# =============================================================================
+# Testing & Coverage
+# =============================================================================
+
+# Test coverage reports — generated on demand, not source
+.coverage
+htmlcov/
+.pytest_cache/
